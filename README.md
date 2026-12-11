@@ -1,6 +1,6 @@
 # IAM-PERMISSIONS-EXPLORER
 
-# The idea:
+# The idea
 Companies give their users and apps far more cloud access than they need. Only about 1% of it gets used. Removing the extra access is risky, because removing the wrong thing can break production, so most teams leave it as it is.
 
 This product helps security teams remove unused access safely, in three steps: find it, check it, fix it.
